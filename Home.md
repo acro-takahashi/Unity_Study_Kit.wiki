@@ -1,5 +1,5 @@
 Unityで以下の内容を実装することが出来る学習です。
-
+# もくじ
 1. [Unityインストール](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)
 2. Standard Assetsを用いてキャラ操作
 3. UnityChanを用いてキャラ操作
@@ -16,3 +16,15 @@ Unityで以下の内容を実装することが出来る学習です。
 
 # Unityをインストールしよう
 Unityをインストールするための手順となります。
+1. [https://unity3d.com/jp/get-unity/download](https://unity3d.com/jp/get-unity/download)にアクセスする
+2. 「Unity Hub をダウンロード」を選択  
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159203315-beda5100-78a7-41b2-8fce-40f670a210e6.jpg)
+3. インストーラーに沿ってインストールする  
+4. Unity Hubを起動する  
+※日本語化する場合はUnity HubとUnityプロジェクト内では別々にする必要があります。  
+　Unity Hubの日本語化の方法を以下図に沿って実施（プロジェクト内は後に実施します）  
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159204292-8fbb83da-404d-43a8-b706-c52d6309e494.jpg)  
+5. Unityをインストールする（推奨リリースのバージョンのほうがネット上にあるソースに適応している可能性が高いです)  
+![06](https://user-images.githubusercontent.com/91651462/159204383-4329ef58-458f-4153-9406-dcd2724ace83.jpg)
+
+
