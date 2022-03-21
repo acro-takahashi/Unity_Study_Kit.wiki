@@ -16,7 +16,8 @@ Unityで以下の内容を実装することが出来る学習です。
 
 # Unityをインストールしよう
 [もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#%E3%82%82%E3%81%8F%E3%81%98)  
-Unityをインストールするための手順となります。
+Unityをインストールするための手順となります。  
+※[https://id.unity.com/en/conversations/4f7ece7d-4b04-4859-b80a-66916af3494500ff](https://id.unity.com/en/conversations/4f7ece7d-4b04-4859-b80a-66916af3494500ff)　でアカウントを作成すること
 1. [https://unity3d.com/jp/get-unity/download](https://unity3d.com/jp/get-unity/download)にアクセスする
 2. 「Unity Hub をダウンロード」を選択  
 ![UnityDL1](https://user-images.githubusercontent.com/91651462/159203315-beda5100-78a7-41b2-8fce-40f670a210e6.jpg)
@@ -30,7 +31,12 @@ Unityをインストールするための手順となります。
 ![UnityDL1](https://user-images.githubusercontent.com/91651462/159204808-036b87e0-039d-45e2-922c-e8dd1ecd068d.jpg)  
 ※LTSはLong Time Support（長期サポート）の略  
 以下は赤枠は推奨、その他必要な場合にチェックをつける（後程追加も可能なため、ミスしても特段問題なし）
-![UnityDL1](https://user-images.githubusercontent.com/91651462/159205218-25889b1e-4266-4f55-ba1f-c7077b5509e0.jpg)
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159205218-25889b1e-4266-4f55-ba1f-c7077b5509e0.jpg)  
 
-6. **DLが完了するまで待つ**
-
+6. **DLが完了するまで待つ**  
+7. Unityアカウントでログインする  
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159212914-87ed51da-abbe-4d84-8c03-4a660a9ce8ba.jpg)  
+8. 歯車＞ライセンス管理で「新規ライセンスの認証」から任意のものを選択する  
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159213142-277f87e0-ae97-4a67-b721-07ac75b21339.jpg)  
+  
+これで環境設定の「←」から戻り、プロジェクトから新規プロジェクト作成が可能になります。
