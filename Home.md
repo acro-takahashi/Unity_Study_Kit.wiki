@@ -15,7 +15,7 @@ Unityで以下の内容を実装することが出来る学習です。
 
 
 # Unityをインストールしよう
-[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/Home/_edit#%E3%82%82%E3%81%8F%E3%81%98)  
+[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#%E3%82%82%E3%81%8F%E3%81%98)  
 Unityをインストールするための手順となります。
 1. [https://unity3d.com/jp/get-unity/download](https://unity3d.com/jp/get-unity/download)にアクセスする
 2. 「Unity Hub をダウンロード」を選択  
