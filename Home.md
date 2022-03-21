@@ -1,6 +1,6 @@
 Unityで以下の内容を実装することが出来る学習です。
 
-1. Unityインストール
+1. [Unityインストール](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)
 2. Standard Assetsを用いてキャラ操作
 3. UnityChanを用いてキャラ操作
 1. キャンパス指定方法
