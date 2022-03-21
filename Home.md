@@ -25,6 +25,11 @@ Unityをインストールするための手順となります。
 　Unity Hubの日本語化の方法を以下図に沿って実施（プロジェクト内は後に実施します）  
 ![UnityDL1](https://user-images.githubusercontent.com/91651462/159204292-8fbb83da-404d-43a8-b706-c52d6309e494.jpg)  
 5. Unityをインストールする（推奨リリースのバージョンのほうがネット上にあるソースに適応している可能性が高いです)  
-![06](https://user-images.githubusercontent.com/91651462/159204383-4329ef58-458f-4153-9406-dcd2724ace83.jpg)
+![06](https://user-images.githubusercontent.com/91651462/159204383-4329ef58-458f-4153-9406-dcd2724ace83.jpg)  
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159204808-036b87e0-039d-45e2-922c-e8dd1ecd068d.jpg)  
+※LTSはLong Time Support（長期サポート）の略  
+以下は赤枠は推奨、その他必要な場合にチェックをつける（後程追加も可能なため、ミスしても特段問題なし）
+![UnityDL1](https://user-images.githubusercontent.com/91651462/159205218-25889b1e-4266-4f55-ba1f-c7077b5509e0.jpg)
 
+6. **DLが完了するまで待つ**
 
