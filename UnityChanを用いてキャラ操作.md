@@ -67,7 +67,7 @@ Asset Store（アセットストア）は、Unityで扱えるアセット（素�
 ここでは全てインポートしたい為、すべてにチェックを入れている状態で、「インポート」を選択します。  
 <img src="https://user-images.githubusercontent.com/100058796/160279131-b327911c-232b-4eda-a309-57838c36ee25.png" width="50%">
 
-インポートには少し時間がかかります
+インポートには少し時間がかかります  
 ![](https://user-images.githubusercontent.com/100058298/160267943-2303cbfa-c8fe-41eb-ab1e-334c3d64c11c.png)
 
 10. 「プロジェクト」ウィンドウ＞「Assets」フォルダ内に「unity-chan!」が表示されていれば、インポート完了
