@@ -1,5 +1,4 @@
-# Standard Assetsを用いてキャラ操作  
-  
+[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8)  
 Asset Store(アセットストア)より「Standard Assets」を追加して、
 キャラを配置、操作してみよう    
 
@@ -92,4 +91,6 @@ Characters>ThirdPersonCharacter>Models>Ethanをドラッグ＆ドロップで左
 ## ⑦キャラクターを動かしてみよう
 Unityの上部の再生ボタンより、動作させます。  
 キーボードの方向キーで移動、スペースでジャンプができます。  
-![](https://user-images.githubusercontent.com/100058298/160275212-eb439337-3320-42da-b90f-b475a1462c08.gif)
+![](https://user-images.githubusercontent.com/100058298/160275212-eb439337-3320-42da-b90f-b475a1462c08.gif)  
+  
+[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8)  
