@@ -1,28 +1,33 @@
 [もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8)  
 # 新規プロジェクトを作成しよう
 
-1.Unity Hubを起動する
+1. Unity Hubを起動する
 
-2.サイドバーの「プロジェクト」を選択し、「新しいプロジェクト」をクリックする
+2. サイドバーの「プロジェクト」を選択し、「新しいプロジェクト」をクリックする
 
 <img src="https://user-images.githubusercontent.com/100058796/160267090-c2448578-f1bd-48df-a9a9-10904247e5e8.png" width="70%">
 
 
-3.テンプレート一覧の中から「3D　コア」を選択する
+3. テンプレート一覧の中から「3D　コア」を選択する
+
 <img src="https://user-images.githubusercontent.com/100058796/160277749-58a35d6a-a225-4d79-acb4-6068034922de.png" width="70%">
 
-4.「保存場所」欄のフォルダアイコンをクリックし、プロジェクトを保存する任意の箇所を指定する
+4. 「保存場所」欄のフォルダアイコンをクリックし、プロジェクトを保存する任意の箇所を指定する
+
 　※ここでは「Unity-chan test」フォルダとする  
 <img src="https://user-images.githubusercontent.com/100058796/160277552-15ef4fed-e54c-45ae-b60d-09996935489e.png" width="70%">
 
-5.任意の「プロジェクト名」を設定する  
+5. 任意の「プロジェクト名」を設定する  
+
 　※ここでは「Unity-chan」とする  
 <img src="https://user-images.githubusercontent.com/100058796/160277804-50e3e82a-262b-486a-9c85-ba55b1d3fd11.png" width="40%">
 
-6.「プロジェクト作成」をクリックする
+6. 「プロジェクト作成」をクリックする
+
 <img src="https://user-images.githubusercontent.com/100058796/160277907-ad7bd69b-31ce-46b9-998f-f5ddfa504bc6.png" width="75%">
 
-7.しばらく待機するとプロジェクトが立ち上がる
+7. しばらく待機するとプロジェクトが立ち上がる
+
 <img src="https://user-images.githubusercontent.com/100058796/160267510-51ade151-af97-4142-94a4-0207915eceb1.png" width="75%">
 
 # 「 UnityChan」の  Assetsを追加しよう  
