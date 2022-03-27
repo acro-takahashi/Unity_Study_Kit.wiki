@@ -116,4 +116,5 @@ UnityChanのAssetsはデフォルト設定の場合、
 1. 「unity-chan!」＞「Unity-chan! Model」＞「Prefabs」＞「for Locomotion」＞「unitychan_dynamic_locomotion」を選択し、  
 インスペクターから「Face Update」コンポーネントのチェックを外す  
 <img src="https://user-images.githubusercontent.com/100058796/160282194-85eb682e-74e9-40ff-8d6b-99b40e59bae1.png" width="70%">  
+
 [もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8)  
