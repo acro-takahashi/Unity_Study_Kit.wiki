@@ -17,7 +17,7 @@ Unityで以下の内容を実装することが出来る学習です。
 
 
 # Unityをインストールしよう
-[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8#%E3%82%82%E3%81%8F%E3%81%98)  
+[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)  
 Unityをインストールするための手順となります。  
 ※[https://id.unity.com/en/conversations/4f7ece7d-4b04-4859-b80a-66916af3494500ff](https://id.unity.com/en/conversations/4f7ece7d-4b04-4859-b80a-66916af3494500ff)　でアカウントを作成すること
 1. [https://unity3d.com/jp/get-unity/download](https://unity3d.com/jp/get-unity/download)にアクセスする
@@ -41,4 +41,5 @@ Unityをインストールするための手順となります。
 8. 歯車＞ライセンス管理で「新規ライセンスの認証」から任意のものを選択する  
 ![UnityDL1](https://user-images.githubusercontent.com/91651462/159213142-277f87e0-ae97-4a67-b721-07ac75b21339.jpg)  
   
-これで環境設定の「←」から戻り、プロジェクトから新規プロジェクト作成が可能になります。
+これで環境設定の「←」から戻り、プロジェクトから新規プロジェクト作成が可能になります。  
+[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)  
