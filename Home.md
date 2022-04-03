@@ -5,6 +5,7 @@ Unityで以下の内容を実装することが出来る学習です。
 1. [Unityインストール](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)（完成）
 2. [Standard Assetsを用いてキャラ操作](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/Standard-Assets%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E3%82%AD%E3%83%A3%E3%83%A9%E6%93%8D%E4%BD%9C#:~:text=Settings-,Standard%20Assets%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E3%82%AD%E3%83%A3%E3%83%A9%E6%93%8D%E4%BD%9C,-Edit)（完成）
 3. [UnityChanを用いてキャラ操作](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/UnityChan%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E3%82%AD%E3%83%A3%E3%83%A9%E6%93%8D%E4%BD%9C)（完成）
+1. キャラクター動作とカメラ動作を連携させる
 1. キャンパス指定方法
 4. WebGLのビルド～アップロードまで
 5. Japanese Otaku Cityを用いて街グラフィックの配置
