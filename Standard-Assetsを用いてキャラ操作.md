@@ -93,4 +93,3 @@ Unityの上部の再生ボタンより、動作させます。
 キーボードの方向キーで移動、スペースでジャンプができます。  
 ![](https://user-images.githubusercontent.com/100058298/160275212-eb439337-3320-42da-b90f-b475a1462c08.gif)  
   
-[もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)  
