@@ -9,7 +9,7 @@ Unityで以下の内容を実装することが出来る学習です。
 1. [キャンパス指定方法](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E6%8C%87%E5%AE%9A%E6%96%B9%E6%B3%95)（完成）
 4. WebGLのビルド～アップロードまで
 5. [Japanese Otaku Cityを用いて街グラフィックの配置](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/Japanese-Otaku-City%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E8%A1%97%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%81%AE%E9%85%8D%E7%BD%AE)（完成）
-6. SAColliderBuilderを用いて街グラフィックの当たり判定実装
+6. [SAColliderBuilderを用いて街グラフィックの当たり判定実装](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/SAColliderBuilder%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E8%A1%97%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%81%AE%E5%BD%93%E3%81%9F%E3%82%8A%E5%88%A4%E5%AE%9A%E5%AE%9F%E8%A3%85)（完成）
 6. 時間経過でエネミーの移動の実装【ソース作成】
 7. 弾を前に射出する動作の実装【ソース作成】
 8. HPの実装【ソース作成】
