@@ -45,4 +45,4 @@
 11. Otaku Cityを配置してみよう
 ZRNAssets＞005339_08932_25_14＞Models　内にある
 「PQ_Remake_AKIHABARA」をヒエラルキーにドラッグ&ドロップで配置完了となります。
-![](https://user-images.githubusercontent.com/87881133/162609222-26b141c9-abbc-41e1-869d-967ef304b045.png)
+![(https://user-images.githubusercontent.com/91651462/162615665-03390b4d-c6af-431f-8deb-2545820b7a33.png)
