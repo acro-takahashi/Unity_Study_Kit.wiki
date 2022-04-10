@@ -34,7 +34,7 @@
 <img src="https://user-images.githubusercontent.com/87881133/162608321-21c97741-8d93-4e27-a85f-b4f1851c2ea5.png" width="75%">
 
 9. 不要なものが多くあるため、画像の通りのチェック状況にして「インポート」を選択します。  
-<img src="https://user-images.githubusercontent.com/87881133/162608965-6dbfaeec-b935-4d2f-abef-ab25e5e0f562.png" width="50%">
+<img src="https://user-images.githubusercontent.com/91651462/162615510-7a39bc97-9b84-4970-9949-3874395a750c.png" width="50%">
 
 インポートには少し時間がかかります  
 ![](https://user-images.githubusercontent.com/100058298/160267943-2303cbfa-c8fe-41eb-ab1e-334c3d64c11c.png)
