@@ -14,7 +14,7 @@ Unityで以下の内容を実装することが出来る学習です。
 7. [弾を前に射出する動作の実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E5%BC%BE%E3%82%92%E5%89%8D%E3%81%AB%E5%B0%84%E5%87%BA%E3%81%99%E3%82%8B%E5%8B%95%E4%BD%9C%E3%81%AE%E5%AE%9F%E8%A3%85%E3%80%90%E3%82%BD%E3%83%BC%E3%82%B9%E4%BD%9C%E6%88%90%E3%80%91)（完成）
 8. [HPの実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/HP%E5%AE%9F%E8%A3%85%E7%94%A8)（12と同スクリプトで作成）  
 9. [死亡判定の実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/HP%E5%AE%9F%E8%A3%85%E7%94%A8)（11と同スクリプトで作成）  
-10. [オブジェクトをトリガーに特定座標に移動【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%AF%E3%83%BC%E3%83%97)（ソースだけ完成）
+10. [オブジェクトをトリガーに特定座標に移動【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%AF%E3%83%BC%E3%83%97%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)（完成）
 
 
 # Unityをインストールしよう
