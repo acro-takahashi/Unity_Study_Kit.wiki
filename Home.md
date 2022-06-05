@@ -12,10 +12,9 @@ Unityで以下の内容を実装することが出来る学習です。
 6. [SAColliderBuilderを用いて街グラフィックの当たり判定実装](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/SAColliderBuilder%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E8%A1%97%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%81%AE%E5%BD%93%E3%81%9F%E3%82%8A%E5%88%A4%E5%AE%9A%E5%AE%9F%E8%A3%85)（完成）
 6. [時間経過でエネミーの移動の実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E6%99%82%E9%96%93%E7%B5%8C%E9%81%8E%E3%81%A7%E3%82%A8%E3%83%8D%E3%83%9F%E3%83%BC%E3%81%AE%E7%A7%BB%E5%8B%95%E3%81%AE%E5%AE%9F%E8%A3%85%E3%80%90%E3%82%BD%E3%83%BC%E3%82%B9%E4%BD%9C%E6%88%90%E3%80%91)（完成）
 7. [弾を前に射出する動作の実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E5%BC%BE%E3%82%92%E5%89%8D%E3%81%AB%E5%B0%84%E5%87%BA%E3%81%99%E3%82%8B%E5%8B%95%E4%BD%9C%E3%81%AE%E5%AE%9F%E8%A3%85%E3%80%90%E3%82%BD%E3%83%BC%E3%82%B9%E4%BD%9C%E6%88%90%E3%80%91)（完成）
-8. [HPの実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/HP%E5%AE%9F%E8%A3%85%E7%94%A8)（12と同スクリプトで作成）  
-9. [死亡判定の実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/HP%E5%AE%9F%E8%A3%85%E7%94%A8)（11と同スクリプトで作成）  
 10. [オブジェクトをトリガーに特定座標に移動【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/%E3%83%AF%E3%83%BC%E3%83%97%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)（完成）
-
+8. [HPの実装と死亡判定の実装【ソース作成】](https://github.com/acro-takahashi/Unity_Study_Kit/wiki/HP%E5%AE%9F%E8%A3%85%E7%94%A8)（12と同スクリプトで作成）  
+⇒ソースのみ記載しましたので、元となる内容を確認しながら実装してみてください！
 
 # Unityをインストールしよう
 [もくじに戻る](https://github.com/acro-takahashi/Unity_Study_Kit/wiki#unity%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)  
