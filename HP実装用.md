@@ -1,4 +1,12 @@
-内部カウント処理
+ソースのみ記載しますので、どういった処理となるか、  
+どうやると実装可能なのかをいろいろ試してみてください！  
+
+
+以下が参考用のチケットとなります。  
+https://github.com/acro-takahashi/SapporoFPS/issues/11  
+https://github.com/acro-takahashi/SapporoFPS/issues/12  
+https://github.com/acro-takahashi/SapporoFPS/issues/28  
+
 ```
 using Invector.vCharacterController;
 using System.Collections;
